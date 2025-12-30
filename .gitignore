@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Env
+venv/
+env/
+.env
+review_analyzer/
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+secrets.toml
+
+# Data & Output
+# input/ 폴더는 깃허브에 올리기 위해 주석 처리하거나 제거함
+# input/
+output/
+*.csv
+!input/*.csv
+!input/*.xlsx
